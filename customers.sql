@@ -31,4 +31,5 @@ INSERT INTO customers (id, first_name, last_name, age, city) VALUES
     (22, 'Michael', 'Richardson', 67, 'Salt Lake City'),
     (23, 'Camila', 'Cox', 25, 'Raleigh'),
     (24, 'Sebastian', 'Howard', 43, 'Tampa'),
-    (25, 'Elizabeth', 'Ward', 36, 'Kansas City');
+    (25, 'Elizabeth', 'Ward', 36, 'Kansas City'),
+    (26, 'Grace', 'Thompson', 31, 'Houston');
